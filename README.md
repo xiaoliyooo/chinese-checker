@@ -1,11 +1,11 @@
 # Chinese Checker (中文检查器)
 
-一个用于检查文件中可能未做国际化的中文内容的命令行工具（忽略注释和log）。
+一个用于检查(vue,ts)文件中可能未做国际化的中文内容的命令行工具（忽略注释和log）。
 
 > [!IMPORTANT]
 > 仅支持 **macOS** 系统
 >
-> 仅支持 **Vue** 项目
+> 仅支持 **Vue3** 项目
 
 ## 📦 安装
 
@@ -45,10 +45,11 @@ source ~/.zshrc  # 或 source ~/.bashrc等等
 
 ```bash
 ckc ~/your-project/**/*.vue
+ckc ~/your-project/**/*.ts
 ```
 
 ## 📝 注意事项
 
 - 仅支持 **macOS**
-- 仅支持 **Vue**
+- 仅支持 **Vue3** 项目
 - 确保安装完成后正确配置了环境变量
